@@ -34,8 +34,21 @@ The child touches pictures, and Fahm says the words out loud in Derja. Around th
 
 ## Demo
 
-- [Product demo](docs/images/fahm-demo.mp4) (1 min 18 s, with sound): the child's board, routines, games, stories and speech practice, then the parents' space, where an adult approves each AI-prepared plan.
-- [Live coach round](docs/images/fahm-live-coach-demo.mp4) (26 s): Fahm models the word, the child answers, Fahm responds.
+The child's board, routines, games, stories and speech practice, then the parents' space, where an adult approves each AI-prepared plan (1 min 18 s, with sound, [full quality](docs/images/fahm-demo.mp4)):
+
+https://github.com/user-attachments/assets/aeffd0fb-a653-4100-a2c1-ff758dca917a
+
+A live coach round: Fahm models the word, the child answers, Fahm responds (26 s, [file](docs/images/fahm-live-coach-demo.mp4)):
+
+https://github.com/user-attachments/assets/57d2c33e-f88e-4fa6-9b1a-e32862fbce5b
+
+## 🏆 Hackathon winner
+
+Fahm won **first place** at **Hack with AI for Inclusion**, the 2026 hackathon organised by Université Dauphine Tunis with EY and UNDP (PNUD). Over three days in December 2026, more than 100 participants in 17 teams built AI projects for a more inclusive society.
+
+![The Fahm team celebrating on stage with the first-place cheque](docs/images/hackathon-win.jpg)
+
+Read about it on LinkedIn: [the winners, announced by Université Dauphine Tunis](https://www.linkedin.com/posts/universite-dauphine-tunis_dauphinetunis-hackathon2026-iaforinclusion-activity-7537967522332033024-ozHn) · [EY's look back at the event](https://www.linkedin.com/feed/update/urn:li:activity:7543587048679710721/) · [another post](https://www.linkedin.com/feed/update/urn:li:activity:7538314710740459522/)
 
 ## Contents
 
