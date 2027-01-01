@@ -32,10 +32,10 @@ The child touches pictures, and Fahm says the words out loud in Derja. Around th
 
 ![Fahm's screens: home, talking board, game, daily routine and parents' space](docs/images/screens.jpg)
 
-<div align="center">
-  <video src="docs/images/fahm-live-coach-demo.mp4" controls width="280" title="Fahm live coach demo"></video>
-  <p><sub>Demo: a live coach round — Fahm models the word, the child answers, Fahm responds.</sub></p>
-</div>
+## Demo
+
+- [Product demo](docs/images/fahm-demo.mp4) (1 min 18 s, with sound): the child's board, routines, games, stories and speech practice, then the parents' space, where an adult approves each AI-prepared plan.
+- [Live coach round](docs/images/fahm-live-coach-demo.mp4) (26 s): Fahm models the word, the child answers, Fahm responds.
 
 ## Contents
 
