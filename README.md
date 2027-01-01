@@ -36,11 +36,11 @@ The child touches pictures, and Fahm says the words out loud in Derja. Around th
 
 The child's board, routines, games, stories and speech practice, then the parents' space, where an adult approves each AI-prepared plan (1 min 18 s, with sound, [full quality](docs/images/fahm-demo.mp4)):
 
-https://github.com/user-attachments/assets/aeffd0fb-a653-4100-a2c1-ff758dca917a
+https://github.com/user-attachments/assets/57d2c33e-f88e-4fa6-9b1a-e32862fbce5b
 
 A live coach round: Fahm models the word, the child answers, Fahm responds (26 s, [file](docs/images/fahm-live-coach-demo.mp4)):
 
-https://github.com/user-attachments/assets/57d2c33e-f88e-4fa6-9b1a-e32862fbce5b
+https://github.com/user-attachments/assets/aeffd0fb-a653-4100-a2c1-ff758dca917a
 
 ## 🏆 Hackathon winner
 
